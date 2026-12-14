@@ -32,8 +32,7 @@
 /* Default */
 .button.button-default {
 	--button-text:#ffffff;
-	--button-background:#2457F5;
-	--button-border:1px solid #ffffff;
+	--button-background:#6D4AFF; /* Proton Mail purple */
 }
 
 /* Amazon */
@@ -216,7 +215,6 @@
 .button-github {
 	--button-text:#ffffff;
 	--button-background:#000000;
-	--button-border:1px solid #FFFFFF;
 }
 
 /* GitLab */
