@@ -114,7 +114,7 @@ body {
 /* Footer */
 footer {
 	margin:var(--spacing-xxl) 0;            /* 4rem (64px) top and bottom */
-    font-size:var(--scale-0);
+    font-size:0.5rem;                       /* 8px */
 }
 
 /* Responsive adjustments */
